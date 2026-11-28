@@ -1,6 +1,6 @@
 # Satya Ganesh
 
-Frontend-focused full-stack engineer based in Pune. I build enterprise SaaS applications with React, TypeScript and Node.js.
+Full-stack engineer based in Pune. I build enterprise SaaS applications end to end: React and TypeScript interfaces, Node.js and ASP.NET Core APIs, and the databases behind them.
 
 Currently at Centralogic, working on document-processing and workflow products.
 
