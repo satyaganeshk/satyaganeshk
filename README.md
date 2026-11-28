@@ -1,0 +1,26 @@
+# Satya Ganesh
+
+Frontend-focused full-stack engineer based in Pune. I build enterprise SaaS applications with React, TypeScript and Node.js.
+
+Currently at Centralogic, working on document-processing and workflow products.
+
+## Stack
+
+- **Frontend:** React, TypeScript, Material UI, Tailwind CSS, Zustand
+- **Backend:** Node.js, Express, ASP.NET Core
+- **Data:** PostgreSQL, MongoDB, SQLite, Cosmos DB
+- **Tooling:** Vite, Git, REST APIs, Swagger
+
+## Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [vote-app](https://github.com/satyaganeshk/vote-app) | Role-based, single-vote election system with a secret-ballot API ([frontend](https://github.com/satyaganeshk/vote-frontend), [backend](https://github.com/satyaganeshk/vote-backend)) | React, Node, TypeScript, SQLite |
+| [SomeMachineCoding](https://github.com/satyaganeshk/SomeMachineCoding) | Frontend machine-coding challenges built as production-style React apps | React, TypeScript, MUI, Zustand |
+| [N7finetech](https://github.com/satyaganeshk/N7finetech) | Responsive banking product build for a full-stack SDE assignment | TypeScript, Tailwind |
+| [LibraryM](https://github.com/satyaganeshk/LibraryM) | Layered library-management backend with borrow and return tracking | ASP.NET Core, Cosmos DB |
+
+## Contact
+
+- Portfolio: https://satya-portfolio-two-iota.vercel.app/
+- Location: Pune, India
