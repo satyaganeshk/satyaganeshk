@@ -16,9 +16,8 @@ Currently at Centralogic, working on document-processing and workflow products.
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [vote-app](https://github.com/satyaganeshk/vote-app) | Role-based, single-vote election system with a secret-ballot API ([frontend](https://github.com/satyaganeshk/vote-frontend), [backend](https://github.com/satyaganeshk/vote-backend)) | React, Node, TypeScript, SQLite |
-| [SomeMachineCoding](https://github.com/satyaganeshk/SomeMachineCoding) | Frontend machine-coding challenges built as production-style React apps | React, TypeScript, MUI, Zustand |
-| [N7finetech](https://github.com/satyaganeshk/N7finetech) | Responsive banking product build for a full-stack SDE assignment | TypeScript, Tailwind |
-| [LibraryM](https://github.com/satyaganeshk/LibraryM) | Layered library-management backend with borrow and return tracking | ASP.NET Core, Cosmos DB |
+| [N7finetech](https://github.com/satyaganeshk/N7finetech) | Responsive banking product build for a full-stack SDE assignment (live: [n7finetech.vercel.app](https://n7finetech.vercel.app)) | TypeScript, Tailwind |
+| [library-management-api](https://github.com/satyaganeshk/library-management-api) | Layered library-management backend with borrow and return tracking | ASP.NET Core, Cosmos DB |
 
 ## Contact
 
